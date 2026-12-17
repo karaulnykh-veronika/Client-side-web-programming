@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сапёр</title>
+    <link rel="stylesheet" href="MineSweeper.css">
+</head>
+<body>
+    <main class="game">
+        <h1>MineSweeper</h1>
+
+        <div class="game-info">
+            <div>Мин осталось: <span id="minesLeft">20</span></div>
+            <button id="restartButton" type="button">Новая игра</button>
+            <div id="gameMessage">Удачи!</div>
+        </div>
+
+        <div class="board" id="board" aria-label="Игровое поле 12 на 12"></div>
+
+        <p class="help">
+            Левая кнопка—открыть клетку. Правая кнопка—поставить флажок.<br>
+            Стрелки—перемещение, Enter или Пробел—открыть,
+            Ctrl + Enter или Ctrl + Пробел—поставить флажок.
+        </p>
+    </main>
+
+    <script src="MineSweeper.js"></script>
+</body>
+</html>
