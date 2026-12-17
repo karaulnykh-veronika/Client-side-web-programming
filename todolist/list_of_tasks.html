@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="list_of_tasks.css">
+</head>
+<body>
+  <main class="app">
+    <section class="task-panel">
+      <header class="panel-header">
+        <h1>Список задач</h1>
+        <button class="add-button" id="addButton" type="button">
+          <span class="plus">+</span> Добавить
+        </button>
+      </header>
+      <ul class="task-list" id="taskList"></ul>
+    </section>
+  </main>
+
+  <section class="task-card" id="taskCard" aria-hidden="true">
+    <h2>Карточка задачи</h2>
+    <form id="taskForm">
+      <label class="field-label" for="taskDescription">Задача</label>
+      <input id="taskDescription" name="description" type="text"
+             placeholder="Описание задачи" maxlength="120" required>
+      <label class="priority-option">
+        <input id="taskPriority" type="checkbox">
+        <span class="fake-checkbox"></span>
+        <span>Высокий приоритет</span>
+        <span class="priority-bolt">ϟ</span>
+      </label>
+      <div class="form-actions">
+        <button class="save-button" type="submit">Сохранить</button>
+        <button class="cancel-button" id="cancelButton" type="button">Отменить</button>
+      </div>
+    </form>
+  </section>
+
+  <script src="list_of_tasks.js"></script>
+</body>
+</html>
